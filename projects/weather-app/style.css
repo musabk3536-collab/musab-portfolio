@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101d40, #176b87);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.weather-container {
+    width: 90%;
+    max-width: 420px;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid #38bdf8;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.weather-container h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.weather-container p {
+    color: #dbeafe;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 13px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #10213d;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.weather-info {
+    margin-top: 35px;
+}
+
+.weather-info h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.weather-info h1 {
+    font-size: 55px;
+    color: #7dd3fc;
+}
+
+.weather-info p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* EXTRA WEATHER INFORMATION */
+.extra-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.extra-info div {
+    flex: 1;
+    padding: 18px 10px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+}
+
+.extra-info h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #bae6fd;
+}
+
+.extra-info p {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+/* BACK TO PORTFOLIO BUTTON */
+.back-btn {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    color: #10213d;
+    text-decoration: none;
+    background: #38bdf8;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 1px solid #7dd3fc;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #0284c7;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+    .back-btn {
+        top: 12px;
+        left: 12px;
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+}
