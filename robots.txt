@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://musabk3536-collab.github.io/musab-portfolio/sitemap.xml
